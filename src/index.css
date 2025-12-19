@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@utility font-Noto-Sans{
+    font-family: "Noto Sans", sans-serif;
+}
+
+.active{
+    background-color: #1abc9c;
+}
