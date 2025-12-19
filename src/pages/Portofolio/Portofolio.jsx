@@ -24,12 +24,12 @@ export default function Portofolio() {
               <div className='w-20 h-1 bg-[#2c3e50] ms-3'></div>
           </div>
               <div className="flex flex-wrap  justify-center items-center ">
-                <Card getIMG={getIMG} img="./src/assets/poert1.png"/>
-                <Card getIMG={getIMG} img="./src/assets/port2.png"/>
-                <Card getIMG={getIMG} img="./src/assets/port3.png"/>
-                <Card getIMG={getIMG} img="./src/assets/poert1.png"/>
-                <Card getIMG={getIMG} img="./src/assets/port2.png"/>
-                <Card getIMG={getIMG} img="./src/assets/port3.png"/>
+                <Card getIMG={getIMG} img="/assets/poert1.png"/>
+                <Card getIMG={getIMG} img="/assets/port2.png"/>
+                <Card getIMG={getIMG} img="/assets/port3.png"/>
+                <Card getIMG={getIMG} img="/assets/poert1.png"/>
+                <Card getIMG={getIMG} img="/assets/port2.png"/>
+                <Card getIMG={getIMG} img="/assets/port3.png"/>
               </div>
       </div>
     </div>
